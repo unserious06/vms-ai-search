@@ -9,11 +9,11 @@ Ce projet ajoute de l'intelligence artificielle à Milestone XProtect. Il permet
 
 ```
 Alertes en direct
-Caméra → image → YOLO + suivi → filtre → alarme XProtect
+Caméra -> image -> YOLO + suivi -> filtre -> alarme XProtect
 
 Recherche
-Vidéo → images → YOLO + suivi → découpe des objets → CLIP → FAISS
-Texte → CLIP → comparaison dans FAISS → résultats
+Vidéo -> images -> YOLO + suivi -> découpe des objets -> CLIP -> FAISS
+Texte -> CLIP -> comparaison dans FAISS -> résultats
 ```
 
 - **YOLO11 (large)** détecte les objets.
