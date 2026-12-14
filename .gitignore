@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Données générées (images de personnes)
+*.index
+*.pkl
+
+# Modèles
+*.pt
+
+# Images et vidéos de test
+*.jpg
+*.png
+*.mp4
